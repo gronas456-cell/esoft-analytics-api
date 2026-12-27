@@ -1,0 +1,7 @@
+Flask
+Flask-SQLAlchemy
+psycopg[binary]
+pandas
+openpyxl
+matplotlib
+seaborn
